@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <div class="signup">
+    <form class="signup__form">
+      <h2 class="signup__title">Sign Up</h2>
+      <p class="signup__subtitle">Please fill in this form to create an account!</p>
+      
+      <div class="signup__row">
+        <input type="text" class="signup__input signup__input--half" placeholder="First Name">
+        <input type="text" class="signup__input signup__input--half" placeholder="Last Name">
+      </div>
+      
+      <input type="email" class="signup__input" placeholder="Email">
+      <input type="password" class="signup__input" placeholder="Password">
+      <input type="password" class="signup__input" placeholder="Confirm Password">
+      
+      <div class="signup__checkbox">
+        <input type="checkbox" id="terms" class="signup__checkbox-input">
+        <label for="terms" class="signup__checkbox-label">
+          I accept the <a href="#">Terms of Use</a> & <a href="#">Privacy Policy</a>.
+        </label>
+      </div>
+      
+      <button type="submit" class="signup__button">Sign Up</button>
+      
+      <p class="signup__footer">
+        Already have an account? <a href="#">Login here</a>.
+      </p>
+    </form>
+  </div>
+</body>
+</html>
